@@ -1,0 +1,15 @@
+{
+  "name": "devil-digital",
+  "private": true,
+  "workspaces": [
+    "web",
+    "studio"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=web",
+    "dev:studio": "npm run dev --workspace=studio",
+    "build": "npm run build --workspace=web",
+    "seed": "npm run seed --workspace=studio",
+    "add-cors": "node studio/scripts/add-cors.mjs"
+  }
+}

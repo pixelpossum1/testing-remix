@@ -1,0 +1,24 @@
+{
+  "name": "studio",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "seed": "node scripts/seed.mjs",
+    "add-cors": "node scripts/add-cors.mjs"
+  },
+  "dependencies": {
+    "@sanity/client": "^6.28.0",
+    "@sanity/vision": "^3.77.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanity": "^3.77.0",
+    "styled-components": "^6.1.15"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "typescript": "^5.7.2"
+  }
+}

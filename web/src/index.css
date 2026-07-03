@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #ffffff;
+  --color-background-foreground: #1f1f26;
+  --color-ink: #1f1f26;
+  --color-ink-foreground: #ffffff;
+  --color-muted: #f4f4f5;
+  --color-muted-foreground: #6b6b73;
+  --color-primary: #f5d200;
+  --color-primary-foreground: #1f1f26;
+  --color-border: #e7e7ea;
+  --color-surface: #fafafa;
+  --font-display: "Archivo Black", "Archivo", Arial, sans-serif;
+  --font-heading: "Archivo", Arial, sans-serif;
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --container-padding: 1.5rem;
+  --container-padding-md: 3rem;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --timing-fast: 0.18s;
+  --timing-base: 0.32s;
+  --timing-slow: 0.6s;
+}
+
+@theme {
+  --font-display: var(--font-display);
+  --font-heading: var(--font-heading);
+  --font-sans: var(--font-sans);
+  --max-width-container: 1240px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-background-foreground);
+  background: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.px-container-x {
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+@media (min-width: 768px) {
+  .px-container-x-md {
+    padding-left: var(--container-padding-md);
+    padding-right: var(--container-padding-md);
+  }
+}
+
+.max-w-container {
+  max-width: 1240px;
+}
+
+.bg-background { background-color: var(--color-background); }
+.bg-ink { background-color: var(--color-ink); }
+.bg-primary { background-color: var(--color-primary); }
+.bg-muted { background-color: var(--color-muted); }
+.bg-surface { background-color: var(--color-surface); }
+.text-ink { color: var(--color-ink); }
+.text-primary { color: var(--color-primary); }
+.text-primary-foreground { color: var(--color-primary-foreground); }
+.text-muted-foreground { color: var(--color-muted-foreground); }
+.text-ink-foreground { color: var(--color-ink-foreground); }
+.border-border { border-color: var(--color-border); }
+.border-ink { border-color: var(--color-ink); }
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded-md { border-radius: var(--radius-md); }
+.duration-fast { transition-duration: var(--timing-fast); }
+.duration-base { transition-duration: var(--timing-base); }
+.duration-slow { transition-duration: var(--timing-slow); }

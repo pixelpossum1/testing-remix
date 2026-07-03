@@ -1,0 +1,346 @@
+[
+  {
+    "slug": "battery-point-cafe",
+    "client": "Battery Point Cafe",
+    "category": "Hospitality / Brochure",
+    "year": "2024",
+    "tagline": "A neighbourhood cafe with a story worth reading.",
+    "heroImgKey": "casestudy.battery-point-cafe.hero",
+    "services": [
+      "Brand Direction",
+      "Web Design",
+      "CMS Setup"
+    ],
+    "challenge": "Battery Point Cafe had been operating for nine years with no web presence beyond a Facebook page. Their regulars knew them well; new visitors from the ferry terminal walked past because they had no way to find them. The owners needed a site that felt as warm and unhurried as the cafe itself, without becoming a generic hospitality template.",
+    "goal": "Build a five-page brochure site that introduced the cafe to first-time visitors, presented the seasonal menu clearly, and made the opening hours impossible to miss \u2014 all on an old iPhone with slow 4G.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We spent a morning at the cafe during service, photographed the space, and interviewed the owner about what questions customers asked most often. The brief wrote itself."
+      },
+      {
+        "title": "Design",
+        "body": "We chose a warm typographic palette \u2014 heavy display serif, cream backgrounds, a single olive accent \u2014 that matched the handwritten chalkboards inside. No stock photos. Every image was taken on-site."
+      },
+      {
+        "title": "Build",
+        "body": "Five pages, static CMS, 97 Lighthouse score. The menu updates via a single spreadsheet the owner already managed. Handed over with a 30-minute walkthrough."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "97",
+        "label": "Lighthouse score"
+      },
+      {
+        "stat": "3.2s",
+        "label": "First load, 4G"
+      },
+      {
+        "stat": "+34%",
+        "label": "Table bookings, first 60 days"
+      },
+      {
+        "stat": "5",
+        "label": "Pages shipped"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.battery-point-cafe.screen.1",
+        "caption": "Homepage \u2014 above fold"
+      },
+      {
+        "imgKey": "casestudy.battery-point-cafe.screen.2",
+        "caption": "Menu \u2014 mobile view"
+      }
+    ]
+  },
+  {
+    "slug": "pinpoint-architecture",
+    "client": "Pinpoint Architecture",
+    "category": "Professional / Portfolio",
+    "year": "2024",
+    "tagline": "Portfolio site for a practice that earns every commission on merit.",
+    "heroImgKey": "casestudy.pinpoint-architecture.hero",
+    "services": [
+      "Web Design",
+      "Project CMS",
+      "SEO Setup"
+    ],
+    "challenge": "Pinpoint Architecture had won two state design awards but their website was a 2017 WordPress theme with broken image galleries and a contact form that had not worked in eighteen months. Prospective clients were landing on the site and leaving within fifteen seconds.",
+    "goal": "Rebuild the site around the photography. Commission a new image treatment, create a filterable project archive, and add a clear path to enquiry \u2014 all without burying the work under noise.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We audited the existing analytics, identified the three project types driving most enquiries, and agreed on an information hierarchy that put the photography first and the credentials second."
+      },
+      {
+        "title": "Design",
+        "body": "Monochrome base with a single warm accent. Full-bleed project photography, minimal chrome. The grid adapts from a single masonry column on mobile to a four-column cascade on wide screens."
+      },
+      {
+        "title": "Build",
+        "body": "All projects live in a headless CMS. The practice adds a project via a simple form \u2014 images, category, year, description \u2014 and it appears in the archive within minutes."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "-82%",
+        "label": "Bounce rate drop"
+      },
+      {
+        "stat": "4.1min",
+        "label": "Avg. session duration"
+      },
+      {
+        "stat": "+19",
+        "label": "Enquiries, first quarter"
+      },
+      {
+        "stat": "100",
+        "label": "Projects in archive"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.pinpoint-architecture.screen.1",
+        "caption": "Project archive \u2014 desktop"
+      },
+      {
+        "imgKey": "casestudy.pinpoint-architecture.screen.2",
+        "caption": "Project detail \u2014 gallery view"
+      }
+    ]
+  },
+  {
+    "slug": "wild-coast-tours",
+    "client": "Wild Coast Tours",
+    "category": "Travel / Booking",
+    "year": "2023",
+    "tagline": "Real Tasmanian wilderness. A booking experience to match.",
+    "heroImgKey": "casestudy.wild-coast-tours.hero",
+    "services": [
+      "Web Design",
+      "Online Booking",
+      "Payment Integration"
+    ],
+    "challenge": "Wild Coast Tours was taking bookings entirely via email and phone. The operator was spending three hours a day on enquiries that could have been handled automatically, and missing overnight bookings when the phone was off. Revenue was being lost to competitors with functioning online booking.",
+    "goal": "Design and build a booking-first site that let visitors choose a tour, select a date, and pay \u2014 end to end \u2014 without calling anyone. Keep the experience as wild and direct as the tours themselves.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We mapped every step of the old booking journey, identified the eight questions asked in almost every enquiry, and built those answers directly into the tour pages."
+      },
+      {
+        "title": "Design",
+        "body": "Deep teal and slate, dramatic landscape photography, generous white space. The booking flow was tested with six real customers before a line of production code was written."
+      },
+      {
+        "title": "Build",
+        "body": "Live availability calendar with Stripe checkout. Confirmation emails sent automatically. The operator monitors bookings from a dashboard on their phone between runs."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "62%",
+        "label": "Bookings now online"
+      },
+      {
+        "stat": "-3hrs",
+        "label": "Admin per day"
+      },
+      {
+        "stat": "+28%",
+        "label": "Revenue, year on year"
+      },
+      {
+        "stat": "4.9\u2605",
+        "label": "Post-launch NPS"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.wild-coast-tours.screen.1",
+        "caption": "Tour listing \u2014 desktop"
+      },
+      {
+        "imgKey": "casestudy.wild-coast-tours.screen.2",
+        "caption": "Booking flow \u2014 mobile"
+      }
+    ]
+  },
+  {
+    "slug": "bruny-cellar-door",
+    "client": "Bruny Cellar Door",
+    "category": "Ecommerce",
+    "year": "2023",
+    "tagline": "Bruny Island wine, shipped to your door before you forget the view.",
+    "heroImgKey": "casestudy.bruny-cellar-door.hero",
+    "services": [
+      "Web Design",
+      "Ecommerce",
+      "Stripe Setup",
+      "CMS"
+    ],
+    "challenge": "Bruny Cellar Door sold exclusively through the cellar door and a handful of Hobart restaurants. Without online sales, their reach was physically limited to visitors who made the ferry crossing. Seasonal spikes in foot traffic were not converting to year-round revenue.",
+    "goal": "Build a wine shop that felt like the cellar door \u2014 unhurried, genuine, product-first \u2014 and made purchasing a case as easy as picking one up in person.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We interviewed the winemaker, photographed the vineyard at harvest, and mapped the product range across varietals and vintages. Then we identified the questions buyers asked before committing."
+      },
+      {
+        "title": "Design",
+        "body": "Warm cream, aged timber tones, a refined serif for wine names. Product photography was art-directed on-site. The cart and checkout were designed mobile-first \u2014 most purchases happen on a phone."
+      },
+      {
+        "title": "Build",
+        "body": "Stripe checkout, age-gate, inventory management. The winemaker adds new vintages from a dashboard. Order emails include the tasting notes from the product page."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "$41k",
+        "label": "Online revenue, first 6 months"
+      },
+      {
+        "stat": "3.8%",
+        "label": "Conversion rate"
+      },
+      {
+        "stat": "68%",
+        "label": "Repeat purchase rate"
+      },
+      {
+        "stat": "12",
+        "label": "SKUs at launch"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.bruny-cellar-door.screen.1",
+        "caption": "Shop \u2014 desktop"
+      },
+      {
+        "imgKey": "casestudy.bruny-cellar-door.screen.2",
+        "caption": "Checkout \u2014 mobile"
+      }
+    ]
+  },
+  {
+    "slug": "long-pine-yoga",
+    "client": "Long Pine Yoga",
+    "category": "Wellness / Booking",
+    "year": "2024",
+    "tagline": "A studio that earns its calm with a site that reflects it.",
+    "heroImgKey": "casestudy.long-pine-yoga.hero",
+    "services": [
+      "Web Design",
+      "Class Booking",
+      "CMS"
+    ],
+    "challenge": "Long Pine Yoga had outgrown a basic booking platform that was not branded, not mobile-friendly, and charged a per-transaction fee that was eating into margin. Students were frustrated with the separate login and the owner was paying for a tool she could not customise.",
+    "goal": "Bring the booking experience into the studio's own branded site, make it seamless on mobile, eliminate the per-booking fee, and give the owner control of her own schedule without needing a developer.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We audited the existing platform's pain points with five students, mapped the class schedule workflow, and identified the custom fields the studio needed \u2014 level, props required, mat hire."
+      },
+      {
+        "title": "Design",
+        "body": "Warm sand, soft linen, minimal movement. Long ascenders, graceful display type. The timetable is readable in one glance on a phone screen."
+      },
+      {
+        "title": "Build",
+        "body": "Integrated booking calendar with real-time availability. Automated confirmation and reminder emails. The owner manages the schedule from a clean dashboard between classes."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "-$2.1k",
+        "label": "Platform fees saved, year 1"
+      },
+      {
+        "stat": "91%",
+        "label": "Mobile bookings"
+      },
+      {
+        "stat": "+22%",
+        "label": "Class fill rate"
+      },
+      {
+        "stat": "4.8\u2605",
+        "label": "Student satisfaction"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.long-pine-yoga.screen.1",
+        "caption": "Timetable \u2014 desktop"
+      },
+      {
+        "imgKey": "casestudy.long-pine-yoga.screen.2",
+        "caption": "Booking confirmation \u2014 mobile"
+      }
+    ]
+  },
+  {
+    "slug": "north-hobart-dental",
+    "client": "North Hobart Dental",
+    "category": "Health / Brochure",
+    "year": "2023",
+    "tagline": "A practice that puts people at ease, starting before they walk in.",
+    "heroImgKey": "casestudy.north-hobart-dental.hero",
+    "services": [
+      "Web Design",
+      "CMS",
+      "Google Maps",
+      "Booking Form"
+    ],
+    "challenge": "North Hobart Dental's website was over eight years old, rendered poorly on phones, and ranked on page four of local search for every relevant term. New patient enquiries came almost entirely through word of mouth, which was limiting growth.",
+    "goal": "Redesign the site to be genuinely welcoming \u2014 not clinical \u2014 improve local SEO, add an online enquiry form, and make opening hours and parking information impossible to miss for new patients arriving stressed.",
+    "process": [
+      {
+        "title": "Discovery",
+        "body": "We ran a brief patient survey to understand what information people wanted before their first visit and what had caused anxiety in the past. Parking, wait times, and payment options came up in every response."
+      },
+      {
+        "title": "Design",
+        "body": "Soft off-white, warm sage, a friendly but professional sans-serif. Imagery sourced from an on-site session with the team \u2014 real people, real space, no stock. The tone is reassuring, never clinical."
+      },
+      {
+        "title": "Build",
+        "body": "Six-page site with a booking enquiry form, embedded Google Map, services accordion, and a patient FAQ that addressed every survey concern. Submitted to Google Search Console same day."
+      }
+    ],
+    "outcomes": [
+      {
+        "stat": "P.1",
+        "label": "Local search ranking, 90 days"
+      },
+      {
+        "stat": "+41",
+        "label": "New patients, first quarter"
+      },
+      {
+        "stat": "98",
+        "label": "Accessibility score"
+      },
+      {
+        "stat": "-67%",
+        "label": "Bounce rate vs previous site"
+      }
+    ],
+    "screenshots": [
+      {
+        "imgKey": "casestudy.north-hobart-dental.screen.1",
+        "caption": "Homepage \u2014 desktop"
+      },
+      {
+        "imgKey": "casestudy.north-hobart-dental.screen.2",
+        "caption": "Services \u2014 mobile"
+      }
+    ]
+  }
+]
